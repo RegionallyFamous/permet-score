@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T09:30:35.561Z",
+  "updatedAt": "2026-12-02T09:29:47.458Z",
   "source": "TCGplayer market",
   "gameName": "Gundam Card Game",
   "marketOrigin": "configured market bridge",
   "releaseAudit": {
-    "generatedAt": "2026-12-01T09:30:30.460Z",
+    "generatedAt": "2026-12-02T09:29:45.694Z",
     "status": "degraded",
     "summary": {
       "setsReviewed": 20,
@@ -21,7 +21,7 @@
     }
   },
   "catalogDiscovery": {
-    "generatedAt": "2026-12-01T09:30:31.237Z",
+    "generatedAt": "2026-12-02T09:29:45.774Z",
     "status": "unhealthy",
     "summary": {
       "categoriesChecked": 1,
@@ -37,7 +37,7 @@
       "errors": 0,
       "latestLivePublishedAt": "2027-01-29T00:00:00",
       "latestLocalReleasedAt": "2026-06-26T00:00:00.000Z",
-      "queueLength": 224
+      "queueLength": 225
     }
   },
   "productCount": 1655,
